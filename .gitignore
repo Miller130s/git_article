@@ -1,0 +1,5 @@
+secret_file.txt >> .gitignore
+echo data/ >> .gitignore
+
+echo secret_file.txt
+data/
